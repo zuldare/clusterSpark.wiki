@@ -1,0 +1,10 @@
+Welcome to the clusterSpark wiki!
+
+Esta aplicación nos va a servir para la creación de un Cluster de Servidores de Apache Spark.
+Para ello realizaremos los siguientes pasos:
+* Ejecutaremos el comando `vagrant up` en la carpeta donde tengamos el fichero _Vagrantfile_
+* Esto lanzará la creación de 3 máquinas, 1 master 2 esclavos
+* Una vez que estén las máquinas instaladas:
+   * Haremos `ssh vagrant@192.168.100.101` para acceder a la máquina master (password vagrant)
+   * Haremos `ssh vagrant@192.168.100.102` para acceder a la máquina master (password vagrant)
+   * Haremos `ssh vagrant@192.168.100.101` para acceder a la máquina master (password vagrant)
